@@ -1,0 +1,32 @@
+# .NET build output
+**/bin/
+**/obj/
+**/TestResults/
+
+# IDE and local user settings
+.vs/
+*.user
+*.suo
+
+# Release artifacts (uploaded separately to GitHub Releases)
+/publish/
+
+# Local databases, logs and backups
+*.db
+*.db-shm
+*.db-wal
+log.txt
+*.bak
+*.backup
+
+# Optional proprietary Everything SDK binary; users obtain it from voidtools
+HizliPanel/Everything64.dll
+
+# Duplicate local installer copy
+İnstaller/HizliPanel (1).iss
+
+# Local backup snapshot
+/Backup/
+
+# Machine-specific publish settings may contain local paths
+**/Properties/PublishProfiles/*.pubxml
